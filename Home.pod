@@ -1,3 +1,4 @@
 Welcome to the Voxelmetric wiki!
 <h3>Getting Started</h3>
-To get started with Voxelmetric, import the stuff into your project. To do this, go to <code>Voxelmetric/VoxeUnity/</code> and import all the folders/files from <code>assets</code> into your project. This is basically all you should have to do to get Voxelmetric into your project, and from there, you can mess around with the example scenes and scripts. More wiki pages and documentation to come soon.
+<p>
+To get started with Voxelmetric, import the stuff into your project. To do this, go to <code>Voxelmetric/VoxeUnity/</code> and import all the folders/files from <code>assets</code> into your project. You should also replace the <code>ProjectSettings</code> folder with the <code>ProjectSettings</code> folder from <code>Voxelmetric/VoxeUnity/</code>. An alternative way to do this can be found <a href="https://github.com/richardbiely/Voxelmetric#how-to-run-the-project">here</a>.</p> <p>This is basically all you should have to do to get Voxelmetric into your project, and from there, you can mess around with the example scenes and scripts. More wiki pages and documentation to come soon.</p>
